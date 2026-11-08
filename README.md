@@ -7,7 +7,7 @@ This repository contains research and analysis related to sentiment extraction f
 
 ## Group Research: Sentiment in Earnings Call Transcripts
 
-### 🔎 Research Question
+###  Research Question
 **Which sections of earnings call transcripts (Prepared Remarks vs. Q&A) provide stronger financial sentiment signals?**
 
 ###  Methodology
