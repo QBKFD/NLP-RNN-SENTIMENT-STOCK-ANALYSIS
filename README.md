@@ -25,24 +25,9 @@ This repository contains research and analysis related to sentiment extraction f
 
 ---
 
-## Individual Research: Sentiment & Stock Price Impact
-
-###  Goal
-To investigate **how sentiment extracted from earnings call transcripts influences stock price movements**.
-
-### Methodology
-- **Stock Data:** Retrieved from Yahoo Finance API.
-- **Feature Engineering:**
-  - Stock prices **10-30 days before** transcript release.
-  - Stock prices **3 days after** release.
-  - **Macroeconomic factors** (COVID, U.S. Presidential Elections).
-- **Models Used:**
-  - Traditional ML: **Random Forest, Logistic Regression, XGBoost**
-  - Deep Learning: **LSTM, GRU, CNN, RNN, CNN+RNN**
 
 ###  Results
 - **Sentiment influences stock movement, but impact is modest.**
-- **Best accuracy:** CNN+RNN model with **76% accuracy**.
 - **Sentiment scores improve performance**, but removing macroeconomic factors (COVID/elections) gave better results.
 - **No significant relationship between COVID & stock direction**, but **higher positive sentiment was correlated with stock increases**.
 
@@ -55,6 +40,5 @@ To investigate **how sentiment extracted from earnings call transcripts influenc
 
 
 ##  Conclusion
-This research contributes to understanding **how financial sentiment impacts markets** and highlights the **importance of distinguishing between different transcript sections**. The individual project further demonstrates how **sentiment features enhance predictive stock price models**, providing insights for future research and real-world applications.
-
+This research contributes to understanding **how financial sentiment impacts markets** and highlights the **importance of distinguishing between different transcript sections**. 
 
